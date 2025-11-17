@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there 👋 It's Yoki (Yutong)
+
+I'm a junior double-majoring in Applied Mathematics and CS & Econ (joint) at Boston University, with interests across data analysis and modeling.
+
+I'm building foundations in mathematics, computing, and statistical modeling, while gradually exploring machine learning and NLP. In the future, I aim to pursue applied ML/NLP, focusing on building practical, scalable systems that solve real-world problems.
+
+I also enjoy game development and interactive systems. I'm currently collaborating with friends on an audio-driven adventure game.
+
 
 <!--
 **yoki071002/yoki071002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
