@@ -1,10 +1,10 @@
 ## Hi there 👋 It's Yoki (Yutong)
 
-I'm a junior double-majoring in Applied Mathematics and CS & Econ (joint) at Boston University, with interests across data analysis and modeling.
+I'm a senior majoring in Applied Mathematics and CS & Econ (joint) at Boston University, passionate about Machine Learning and Multimodal AI.
 
-I'm building foundations in mathematics, computing, and statistical modeling, while gradually exploring machine learning and NLP. In the future, I aim to pursue applied ML/NLP, focusing on building practical, scalable systems that solve real-world problems.
+My current focus spans decision tree stability, optimal transport, and multimodal agentic systems. In the future, I aim to pursue a graduate degree in ML/AI, building scalable, intelligence-driven systems for real-world applications.
 
-I also enjoy game development and interactive systems. I'm currently collaborating with friends on an audio-driven adventure game.
+Outside of AI research, I enjoy full-stack engineering, interactive systems, and game development (currently collaborating on an audio-driven adventure game).
 
 
 <!--
